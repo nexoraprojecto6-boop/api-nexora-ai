@@ -31,7 +31,7 @@ const CATALOG_BOTS: CreateCatalogBotDto[] = [
     },
   },
   {
-    name: 'MORGAM',
+    name: 'PRIME GOLD',
     description: 'CALL de 5 ticks com Martingale: duplica o stake após cada perda e reseta no ganho. Progressão máxima $1→$64. Risco elevado. Recomendado apenas em conta demo.',
     strategy: 'martingale',
     tags: ['martingale', 'risco-alto', 'demo'],
@@ -44,7 +44,7 @@ const CATALOG_BOTS: CreateCatalogBotDto[] = [
     },
   },
   {
-    name: 'SCALPER',
+    name: 'ALPHA SNIPER',
     description: 'DIGITOVER 2 (1 tick) no Volatility 100 (1s) com Martingale x2. Risco elevado. Recomendado apenas em conta demo.',
     strategy: 'martingale',
     tags: ['digitos', 'martingale', 'risco-alto', 'demo'],
@@ -57,7 +57,7 @@ const CATALOG_BOTS: CreateCatalogBotDto[] = [
     },
   },
   {
-    name: 'ALFHA',
+    name: 'QUANTUM',
     description: 'DIGITUNDER 7 (1 tick) no Volatility 100 Index com Martingale x2. Risco elevado. Recomendado apenas em conta demo.',
     strategy: 'martingale',
     tags: ['digitos', 'martingale', 'risco-alto', 'demo'],
